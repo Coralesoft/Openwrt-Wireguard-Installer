@@ -406,7 +406,7 @@ do_add() {
   # Create config file
   cat > "$PEERDIR/$new_peer_name.conf" <<EOF
 [Interface]
- PrivateKey = $PPRIV
+PrivateKey = $PPRIV
 Address = $PIP
 DNS = $WG_DNS
 
